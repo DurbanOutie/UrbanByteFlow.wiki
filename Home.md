@@ -6,7 +6,7 @@ Below is a small example of what the UI would be similar to, where a user can wr
 
 
 
-
+![UrbanByteFlow_example.svg](https://github.com/DurbanOutie/UrbanByteFlow/blob/main/UrbanByteFlow_example.svg)
 
 
 
